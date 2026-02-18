@@ -79,6 +79,6 @@ def zip_directories(root_path: str, *, exclude_pattern: str | None = None) -> li
 # Example usage
 if __name__ == "__main__":
     # Zip all directories in the current folder
-    created = zip_directories(r"C:\Users\BRA008\Downloads\Jona", exclude_pattern="__pycache__")
+    created = zip_directories(r"C:\Users\BRA008\Downloads\NewTest", exclude_pattern="__pycache__")
 
     print(f"\nCompleted: {len(created)} folder(s) zipped")
